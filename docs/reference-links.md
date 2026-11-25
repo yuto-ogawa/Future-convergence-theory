@@ -1208,7 +1208,7 @@ Self-Referential Closure)
 
 - https://arweave.net/QXW_ljobeGi0i3XsNiRyBtdfXRjZXexv9TR0Y3CgdSk
 - https://arweave.net/G0dZNziT3D801ytrfwVkxGJk-qrFLk9JA9yVK3rPODw
-
+- https://doi.org/10.5281/zenodo.24542552
 ---
 
 ## 未来収束理論（GitHub)
@@ -1220,19 +1220,19 @@ Self-Referential Closure)
 ## 自然生存・ルッキズム・知的障害・終端選択を包摂する未来収束理論の準形式的統合 ――存在様態、言語化位相、前提更新 OS および保存的接続の統一構造――
 
 - https://arweave.net/gV7pJsZoAvHCCmWA27NyUsbKsExvGm4h1jZkxdtKC9k
-
+- https://doi.org/10.5281/zenodo.24542552
 ---
 
 ## 存在判定としての創造 ──新規オリジナルデザインにおける成立判定と制作過程の存在論的分析──
 
 - https://arweave.net/ZBKUY4FyTGnXMx8V-Pa-RRext8G2ItQHm_LeAWVLGHU
-
+- https://doi.org/10.5281/zenodo.24542677
 ---
 
 ## 第100 論文 完成先行存在論 ――未来完成位相・存在保存生成・前提更新による加算的創造モデルの超克――
 
 - https://arweave.net/vwoHeSWOBYLjfwDiCaZ3729Mkwlhbe7T_LYg_lK7EEU
-
+- https://doi.org/10.5281/zenodo.24542677
 ---
 
 ## 未来収束理論（GitHub）
@@ -1245,4 +1245,4 @@ Self-Referential Closure)
 ――成立障壁の突破・存在保存・具体化による創造生成の普遍構造――
 
 - https://arweave.net/q88xlBQU52cX_Sjpcjnwu_Cp2FpmPPqUEyxmh-VHmcU
-
+- https://doi.org/10.5281/zenodo.24542677
