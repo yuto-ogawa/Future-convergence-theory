@@ -1238,7 +1238,8 @@ Self-Referential Closure)
 ## 未来収束理論（GitHub）
 
 - https://arweave.net/7rWJlEyeLZCOzJYt2tUgw26EVbV6-FZX6lIHIDTnhfE
-
+- 52473a3d-e4ae-4e86-8691-d58d5b714f76
+- BcVgPp_Wqahlx9ItL0tGkoA-8eTsP-LRltEhXDUe52o
 ---
 
 ## 状態イメージとしての創造
@@ -1246,3 +1247,11 @@ Self-Referential Closure)
 
 - https://arweave.net/q88xlBQU52cX_Sjpcjnwu_Cp2FpmPPqUEyxmh-VHmcU
 - https://doi.org/10.5281/zenodo.24542677
+
+---
+
+## 未来収束理論（GitHub)
+
+- https://arweave.net/DYJfUVRrW_PYKYwViZbJiZNCqGSM3xqQHBSnHSmJ0sc
+- 683c983e-85d0-477d-af7c-490b52fd09cd
+- HlizTHYPuEdDUbxquHzt2CRJvAnWxh7Jyzs4myq84s0
