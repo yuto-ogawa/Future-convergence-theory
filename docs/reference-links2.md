@@ -17,3 +17,6 @@ Future Convergence Theory における言語化位相・存在保存・構造的
 - https://arweave.net/0tZWz97GV9DnPHlgbtQp2D-lDv-5RWqt-1-d-IYg9mw
 - 35ee1e9d-c018-4a0e-a40e-bc712bf4c700
 - 9syiFzvcKvXvRPLzWtApT500CXIlm9pxjMbnmuyHvU4
+- https://arweave.net/cA5eZp2Z7UPU0epeu6EaUShrFfArL6o1jl-a4PYZQ4M
+- a34ef6a9-f328-45bd-8351-94429f8c5a7b
+- E5AZLYo4ojpZKAxNtOgOI4cO7S3umvTp9yVjvuly7Pk
