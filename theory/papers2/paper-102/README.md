@@ -8,7 +8,7 @@ Future Convergence Theory における言語化位相・存在保存・構造的
 
 
 - Arweave: https://arweave.net/Q7kHSuuO34nKgoKSKQo9EbvLLpjEGC57u-aF-YsAsBY
-
+- Arweave: https://arweave.net/p0XpaTbsh1J1OCQr3TUS3cBABQUdVhjY3xYsz3uduCI
 - Date: 2026年12月11日
 
 ---
