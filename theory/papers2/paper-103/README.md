@@ -9,9 +9,8 @@
 未来収束・位相保存・創造生成の統合理論
 
 
-- Arweave: https://arweave.net/Q7kHSuuO34nKgoKSKQo9EbvLLpjEGC57u-aF-YsAsBY
-
-- Date: 2026 年12月12日
+- Arweave: https://arweave.net/0tZWz97GV9DnPHlgbtQp2D-lDv-5RWqt-1-d-IYg9mw
+- Date: 2026年12月12日
 
 ---
 
