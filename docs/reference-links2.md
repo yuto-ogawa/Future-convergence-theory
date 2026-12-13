@@ -8,6 +8,7 @@ Future Convergence Theory における言語化位相・存在保存・構造的
 - 06e9dea8-5735-4807-808e-59e0a5e299ae
 - rBJBxSw3oqjX6mOAZw1rDD88S_0c35IxeBr-nS-IbAk
 
+---
   
 ## 存在保存的再構成としての知性
 第1–102 論文の階層的接続と
@@ -20,3 +21,19 @@ Future Convergence Theory における言語化位相・存在保存・構造的
 - https://arweave.net/cA5eZp2Z7UPU0epeu6EaUShrFfArL6o1jl-a4PYZQ4M
 - a34ef6a9-f328-45bd-8351-94429f8c5a7b
 - E5AZLYo4ojpZKAxNtOgOI4cO7S3umvTp9yVjvuly7Pk
+
+---
+
+## paper-98-English
+
+---
+
+## paper-99-English
+
+---
+
+## paper-100-English
+
+---
+
+## paper-101-English
