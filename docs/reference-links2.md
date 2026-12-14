@@ -24,16 +24,8 @@ Future Convergence Theory における言語化位相・存在保存・構造的
 
 ---
 
-## paper-98-English
+## (paper-98-English)(paper-99-English)(paper-100-English)(paper-101-English)
 
----
-
-## paper-99-English
-
----
-
-## paper-100-English
-
----
-
-## paper-101-English
+- https://arweave.net/MyU9TigpCSqE74elF1N7TWV7VH30RztFCQ17Qza1JD4
+- f3a7fada-9a9e-4cf1-950a-621f9f8ac7a1
+- 5AfJmn64fsb0mtZ3rIPKuT6nP-BFQ_bAnz_04FNm5nc
